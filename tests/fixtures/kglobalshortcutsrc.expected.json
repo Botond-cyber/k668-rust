@@ -1,0 +1,140 @@
+[
+ [
+  [
+   "alt"
+  ],
+  "F4",
+  "Close Window (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "PGUP",
+  "Maximize Window (kwin)"
+ ],
+ [
+  [
+   "ctrl"
+  ],
+  "F1",
+  "Switch to Desktop 1 (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "1",
+  "Switch to Desktop 1 (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "LEFT",
+  "Quick Tile Window to the Left (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "TAB",
+  "Walk Through Windows (kwin)"
+ ],
+ [
+  [
+   "alt"
+  ],
+  "TAB",
+  "Walk Through Windows (kwin)"
+ ],
+ [
+  [
+   "ctrl"
+  ],
+  "F9",
+  "Toggle Present Windows (Current desktop) (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "W",
+  "Toggle Overview (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "T",
+  "Toggle Tiles Editor (kwin)"
+ ],
+ [
+  [
+   "alt",
+   "meta"
+  ],
+  "K",
+  "Thing, with comma (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "KP_5",
+  "Keypad (kwin)"
+ ],
+ [
+  [
+   "meta",
+   "shift"
+  ],
+  "1",
+  "Shifted symbol (kwin)"
+ ],
+ [
+  [
+   "meta",
+   "shift"
+  ],
+  "EQUAL",
+  "Plus key (kwin)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "L",
+  "Lock Session (ksmserver)"
+ ],
+ [
+  [
+   "alt",
+   "ctrl"
+  ],
+  "DELETE",
+  "Show Logout Prompt (ksmserver)"
+ ],
+ [
+  [
+   "meta",
+   "shift"
+  ],
+  "PRINTSCREEN",
+  "Capture Rectangular Region (org.kde.spectacle.desktop)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "Q",
+  "Show Activity Switcher (plasmashell)"
+ ],
+ [
+  [
+   "meta"
+  ],
+  "1",
+  "Activate Task Manager Entry 1 (plasmashell)"
+ ]
+]

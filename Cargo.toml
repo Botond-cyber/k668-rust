@@ -1,0 +1,38 @@
+[package]
+name = "k668"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.74"
+description = "Linux driver library for the Redragon K668 (Trundle) keyboard: lighting effects, per-key colours, key remapping, on-board macros and live effects over hidraw"
+license = "MIT"
+readme = "README.md"
+keywords = ["keyboard", "rgb", "redragon", "hidraw", "linux"]
+categories = ["hardware-support", "os::linux-apis"]
+include = ["src/**/*", "data/original.json", "examples/**/*", "tests/**/*", "README.md", "LICENSE", "CHANGELOG.md"]
+
+[dependencies]
+libc = "0.2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+
+[lints.rust]
+missing_docs = "warn"
+missing_debug_implementations = "warn"
+unsafe_code = "deny"
+unsafe_op_in_unsafe_fn = "deny"
+
+[lints.clippy]
+must_use_candidate = "warn"
+return_self_not_must_use = "warn"
+missing_errors_doc = "warn"
+missing_panics_doc = "warn"
+cast_lossless = "warn"
+redundant_closure_for_method_calls = "warn"
+map_unwrap_or = "warn"
+doc_markdown = "warn"
+semicolon_if_nothing_returned = "warn"
+undocumented_unsafe_blocks = "warn"
+
+[package.metadata.docs.rs]
+targets = ["x86_64-unknown-linux-gnu"]
