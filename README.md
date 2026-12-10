@@ -43,7 +43,7 @@ driver. It needs no root, no kernel module and no Python, only a udev rule.
 
    ```toml
    [dependencies]
-   k668 = { git = "https://github.com/<you>/<repo>" }   # or: { path = "k668-rs" }
+   k668 = { git = "https://github.com/Botond-cyber/k668-rust" }   # or: { path = "k668-rs" }
    ```
 
 3. **Check that it works:**
